@@ -1,0 +1,1 @@
+Decode raw Ethereum transaction. Input data without leading "0x".
